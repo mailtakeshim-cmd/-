@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>霧島みらいライオンズクラブ 会員募集</title>
+<style>
+  @font-face { font-family: "ZenMincho"; src: url("fonts/ZenOldMincho-Black.ttf"); font-weight: 900; }
+  @font-face { font-family: "ZenKaku"; src: url("fonts/ZenKakuGothicNew-Black.ttf"); font-weight: 900; }
+  @font-face { font-family: "ZenKaku"; src: url("fonts/ZenKakuGothicNew-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "ZenKaku"; src: url("fonts/ZenKakuGothicNew-Medium.ttf"); font-weight: 500; }
+  @font-face { font-family: "Oswald"; src: url("fonts/Oswald.ttf"); font-weight: 200 700; }
+
+  :root {
+    --navy: #0B1C33;
+    --navy2: #14304F;
+    --navy3: #24496F;
+    --mist: #DCE4EC;
+    --gold: #F0B43A;
+    --white: #F7F5EF;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; background: var(--navy); }
+  .poster {
+    position: relative; width: 1080px; height: 1350px; overflow: hidden;
+    background: var(--navy); color: var(--white);
+    font-family: "ZenKaku", sans-serif;
+  }
+
+  /* ---------- 上部：クラブ名 ---------- */
+  .top {
+    position: absolute; left: 72px; right: 72px; top: 64px;
+    display: flex; justify-content: space-between; align-items: flex-end;
+    padding-bottom: 20px; border-bottom: 2px solid var(--gold);
+  }
+  .club-ja { font-weight: 900; font-size: 40px; letter-spacing: .06em; }
+  .club-en { font-family: "Oswald"; font-weight: 500; font-size: 22px; letter-spacing: .24em; color: var(--gold); }
+
+  /* ---------- 見出し ---------- */
+  .head {
+    position: absolute; left: 64px; top: 150px;
+    font-family: "ZenMincho"; font-weight: 900; line-height: 1.0;
+  }
+  .head .l1 { font-size: 168px; letter-spacing: -.02em; }
+  .head .l2 { font-size: 168px; letter-spacing: -.02em; color: var(--gold); margin-top: 8px; }
+  .lead {
+    position: absolute; left: 72px; top: 548px;
+    font-weight: 700; font-size: 40px; line-height: 1.6; letter-spacing: .04em;
+  }
+
+  /* 縦書きの添え文 */
+  .side {
+    position: absolute; right: 78px; top: 172px;
+    writing-mode: vertical-rl; font-family: "ZenMincho"; font-weight: 900;
+    font-size: 30px; letter-spacing: .34em; line-height: 1.9; color: var(--mist);
+  }
+  .side b { color: var(--gold); font-weight: 900; }
+
+  /* ---------- 霧島連山 ---------- */
+  .land { position: absolute; left: 0; top: 500px; width: 1080px; height: 500px; }
+
+  /* ---------- 活動 ---------- */
+  .acts {
+    position: absolute; left: 72px; right: 72px; top: 986px;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 2px solid var(--gold); border-bottom: 2px solid var(--navy3);
+  }
+  .act { padding: 28px 0 26px; text-align: center; }
+  .act + .act { border-left: 2px solid var(--navy3); }
+  .act svg { width: 64px; height: 64px; stroke: var(--gold); stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .act p { margin-top: 12px; font-weight: 700; font-size: 28px; letter-spacing: .04em; }
+
+  /* ---------- 下部 ---------- */
+  .foot {
+    position: absolute; left: 72px; right: 72px; bottom: 58px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .cta { font-weight: 900; font-size: 38px; letter-spacing: .04em; }
+  .cta small { display: block; font-weight: 500; font-size: 24px; color: var(--mist); letter-spacing: .06em; margin-top: 8px; }
+  .serve {
+    font-family: "Oswald"; font-weight: 600; font-size: 52px; letter-spacing: .06em;
+    color: var(--navy); background: var(--gold); padding: 6px 26px 8px;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <div class="top">
+    <div class="club-ja">霧島みらいライオンズクラブ</div>
+    <div class="club-en">KIRISHIMA MIRAI</div>
+  </div>
+
+  <div class="head">
+    <div class="l1">仲間、</div>
+    <div class="l2">募集中。</div>
+  </div>
+
+  <div class="side">霧島の<b>みらい</b>を、<br>ともにつくる。</div>
+
+  <!-- 霧島連山：左＝韓国岳（平らな山頂）、右＝高千穂峰（とがった山頂） -->
+  <svg class="land" viewBox="0 0 1080 520" preserveAspectRatio="none">
+    <!-- 朝日 -->
+    <circle cx="560" cy="196" r="92" fill="#F0B43A"/>
+    <!-- 遠くの山並み -->
+    <path d="M0 300 L120 262 L210 214 L262 196 L330 196 L392 226 L470 258 L540 248
+             L610 220 L680 178 L736 128 L758 118 L780 128 L842 186 L910 226 L990 250 L1080 262
+             L1080 520 L0 520 Z" fill="#24496F"/>
+    <!-- 霧（上） -->
+    <path d="M0 318 C140 296 260 330 400 312 C540 294 640 322 780 306 C900 292 990 312 1080 300
+             L1080 344 C960 356 860 334 740 350 C600 368 480 338 340 356 C200 374 100 350 0 362 Z"
+          fill="#DCE4EC" opacity=".82"/>
+    <!-- 中くらいの山並み -->
+    <path d="M0 392 L90 362 L180 330 L260 346 L350 318 L430 300 L520 322 L600 312
+             L690 340 L780 324 L880 350 L980 334 L1080 352 L1080 520 L0 520 Z" fill="#14304F"/>
+    <!-- 霧（下） -->
+    <path d="M0 412 C160 392 300 422 470 404 C620 388 760 418 900 400 C980 390 1040 398 1080 394
+             L1080 430 C960 444 830 424 680 440 C520 456 380 430 220 446 C130 455 60 446 0 452 Z"
+          fill="#DCE4EC" opacity=".55"/>
+    <!-- 手前 -->
+    <path d="M0 470 C200 452 380 476 560 462 C740 448 900 470 1080 458 L1080 520 L0 520 Z" fill="#0B1C33"/>
+  </svg>
+
+  <div class="lead">あなたの一歩が、<br>まちの笑顔になる。</div>
+
+  <div class="acts">
+    <div class="act">
+      <!-- 青少年育成：芽 -->
+      <svg viewBox="0 0 48 48"><path d="M24 42V22"/><path d="M24 26c0-8-6-12-14-12 0 8 6 12 14 12z"/><path d="M24 22c0-7 5-11 13-11 0 7-5 11-13 11z"/><path d="M14 42h20"/></svg>
+      <p>青少年育成</p>
+    </div>
+    <div class="act">
+      <!-- 環境保全：山と木 -->
+      <svg viewBox="0 0 48 48"><path d="M10 38C10 20 22 10 40 8c-2 18-12 30-30 30z"/><path d="M10 38L28 20"/></svg>
+      <p>環境保全</p>
+    </div>
+    <div class="act">
+      <!-- 地域奉仕：手と家 -->
+      <svg viewBox="0 0 48 48"><path d="M10 22L24 10l14 12"/><path d="M14 19v13h20V19"/><path d="M6 40c6-4 12-4 18 0s12 4 18 0"/></svg>
+      <p>地域奉仕</p>
+    </div>
+    <div class="act">
+      <!-- 仲間と楽しむ：人 -->
+      <svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 40c0-7 5-12 11-12s11 5 11 12"/><path d="M21 40c0-7 5-12 11-12s11 5 11 12"/></svg>
+      <p>仲間と楽しむ</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="cta">例会の見学、歓迎します。<small>お気軽にメッセージをください</small></div>
+    <div class="serve">We Serve</div>
+  </div>
+
+</div>
+</body>
+</html>
